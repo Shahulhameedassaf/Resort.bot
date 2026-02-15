@@ -1,0 +1,440 @@
+05-02-26 12:03:00 - Use pytorch device_name: cpu
+05-02-26 12:03:00 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+05-02-26 12:03:03 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+05-02-26 12:03:03 - ================================================================================
+05-02-26 12:03:03 - NEW SESSION STARTED
+05-02-26 12:03:03 - ================================================================================
+05-02-26 12:04:43 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+05-02-26 12:04:50 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+05-02-26 12:04:52 - ================================================================================
+05-02-26 12:04:52 - USER QUESTION: What features are included in each villa?
+05-02-26 12:04:52 - BOT ANSWER: I'm so glad you're interested in learning more about our stunning villas! Each villa at our Lush Garden Resorts includes some truly special features that make every stay with us extra special.
+
+You'll get to enjoy not one, not two, but TWO living halls - what a perfect spot for relaxation and connection! Additionally, each villa boasts its own private garden, where you can unwind and let the stresses of everyday life melt away. And if you're feeling hungry or want to host a dinner party, don't worry - every villa comes with its very own dedicated dining hall!
+
+But that's not all! You'll also have your very own private terrace, where you can soak up the sunshine and enjoy the breathtaking views. And when it's time to head out, you'll be treated to private car parking, so you can arrive in style.
+
+What I'm curious - which villa configuration are you leaning towards? Are you excited about our 3BHK or 4BHK options?
+05-02-26 12:04:52 - RESPONSE TIME: 9.23 seconds
+05-02-26 12:04:52 - SOURCES USED:
+05-02-26 12:04:52 -   [1] Score: 80% - Question: What features are included in each villa?
+Answer: Each villa includes 2 living halls, a dining hall, private garden, private terrace, and pr...
+05-02-26 12:04:52 -   [2] Score: 67% - Question: What are the specific villa configurations?
+Answer: There are 6 villas with 3BHK and 2 villas with 4BHK configurations....
+05-02-26 12:04:52 -   [3] Score: 55% - Question: Do villas include dedicated dining halls?
+Answer: Yes, every villa has its own dedicated dining hall....
+05-02-26 12:04:52 - ================================================================================
+05-02-26 12:04:52 - 
+05-02-26 12:06:07 - ================================================================================
+05-02-26 12:06:07 - SESSION ENDED
+05-02-26 12:06:07 - ================================================================================
+05-02-26 12:06:07 - 
+2026-02-05 12:24:41 - Use pytorch device_name: cpu
+2026-02-05 12:24:41 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-02-05 12:24:44 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+2026-02-05 12:24:44 - SESSION STARTED - ID: d4aca102
+2026-02-05 12:25:33 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+2026-02-05 12:25:40 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-05 12:25:43 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+2026-02-05 12:25:43 - ================================================================================
+2026-02-05 12:25:43 - SESSION: d4aca102
+2026-02-05 12:25:43 - QUESTION: How can guests contact Lush Garden Resort for bookings?
+2026-02-05 12:25:43 - ANSWER: You're interested in booking your dream getaway at Lush Garden Resort!
+
+To make that happen, you can easily get in touch with us via phone/WhatsApp at +91 63694 24583 or email us at info@lushgardenresort.in. We'd be delighted to help you plan an unforgettable experience!
+
+Now, are you thinking of a special celebration or just looking for some relaxation time?
+2026-02-05 12:25:43 - TIME: 9.24s
+2026-02-05 12:25:43 - ================================================================================
+2026-02-05 12:27:17 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+2026-02-05 12:27:19 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-05 12:27:22 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+2026-02-05 12:27:22 - ================================================================================
+2026-02-05 12:27:22 - SESSION: d4aca102
+2026-02-05 12:27:22 - QUESTION: Is private car parking available for each villa?
+2026-02-05 12:27:22 - ANSWER: You're looking for some clarity on parking at our lovely villas! I'm happy to report that private car parking is indeed available specifically for each villa. Just imagine pulling up right outside your personal sanctuary, with all the amenities you need at your fingertips!
+
+Now, I'm curious - have you considered what's waiting for you inside your villa when you return from a day of exploring?
+2026-02-05 12:27:22 - TIME: 4.90s
+2026-02-05 12:27:22 - ================================================================================
+2026-02-05 12:28:00 - SESSION ENDED - ID: d4aca102
+2026-02-05 12:30:56 - Use pytorch device_name: cpu
+2026-02-05 12:30:56 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-02-05 12:30:59 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+2026-02-05 12:30:59 - SESSION STARTED - ID: 3acc4e59
+2026-02-05 12:33:02 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+2026-02-05 12:33:15 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-05 12:33:18 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+2026-02-05 12:33:18 - ================================================================================
+2026-02-05 12:33:18 - SESSION: 3acc4e59
+2026-02-05 12:33:18 - QUESTION: Is swimming pool access included in the villa booking?
+2026-02-05 12:33:18 - ANSWER: You're looking to dive into your villa booking at Lush Garden Resort! I've got the scoop for you - swimming pool access is indeed included in your booking, and it's all yours for one hour with the booking. Just imagine lounging by the crystal-clear waters and enjoying some relaxation time.
+
+Now, would you like to know more about the types of leisure activities you can enjoy around the pool?
+2026-02-05 12:33:18 - TIME: 15.93s
+2026-02-05 12:33:18 - ================================================================================
+2026-02-05 12:34:08 - SESSION ENDED - ID: 3acc4e59
+2026-02-05 19:20:02 - Use pytorch device_name: cpu
+2026-02-05 19:20:02 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-02-05 19:20:08 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+2026-02-05 19:20:08 - SESSION STARTED - ID: ceb21688
+2026-02-05 19:20:08 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+2026-02-05 19:20:15 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-05 19:20:21 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+2026-02-05 19:20:21 - ================================================================================
+2026-02-05 19:20:21 - SESSION: ceb21688
+2026-02-05 19:20:21 - QUESTION: 
+2026-02-05 19:20:21 - ANSWER: Welcome to Lush Garden Resorts! I'm thrilled to have you here.
+
+You're wondering what the gallery section showcases? Well, let me tell you - it's a stunning collection of photos that feature all the villas, rooms, our beautiful swimming pool, and other fantastic facilities. It's your chance to get a glimpse into the breathtaking surroundings that await you during your stay with us.
+
+Now, I'm curious - have you had a chance to try out our Pre-order Kitchen yet? We're proud to offer this convenient dining option, where freshly prepared meals are delivered right to your guest room. The perfect way to enjoy a home-cooked meal in the comfort of your own villa!
+
+Our mission at Lush Garden Resorts is all about enhancing your stay with us - continually striving to meet and exceed your expectations.
+
+What's on your agenda for an unforgettable getaway at our beautiful resort?
+2026-02-05 19:20:21 - TIME: 13.41s
+2026-02-05 19:20:21 - ================================================================================
+2026-02-05 19:20:21 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+2026-02-05 19:20:22 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-05 19:20:29 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+2026-02-05 19:20:29 - ================================================================================
+2026-02-05 19:20:29 - SESSION: ceb21688
+2026-02-05 19:20:29 - QUESTION: 
+2026-02-05 19:20:29 - ANSWER: Welcome to Lush Garden Resorts! I'm thrilled to have you here. You're looking for some insight into our lovely resort, aren't you?
+
+Let's start with the gallery section - it showcases a delightful collection of photos featuring our stunning villas, cozy rooms, vibrant swimming pool, and other fantastic facilities. Isn't that just inviting?
+
+Now, when it comes to dining, we've got an exciting option for you! Our Pre-order Kitchen is available, delivering freshly prepared meals right to your guest room. How about trying some local flavors while enjoying the comfort of your own space?
+
+At Lush Garden Resorts, our mission is to provide an exceptional experience that leaves you feeling pampered and delighted. We're committed to continually enhancing guest satisfaction.
+
+I'm so glad I could share these wonderful details with you! Would you like me to tell you more about our exciting activities or perhaps recommend some of the most popular amenities?
+2026-02-05 19:20:29 - TIME: 7.25s
+2026-02-05 19:20:29 - ================================================================================
+2026-02-05 19:20:29 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+2026-02-05 19:20:30 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-05 19:20:38 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+2026-02-05 19:20:38 - ================================================================================
+2026-02-05 19:20:38 - SESSION: ceb21688
+2026-02-05 19:20:38 - QUESTION: 
+2026-02-05 19:20:38 - ANSWER: Welcome to the beautiful world of Lush Garden Resorts! I'm thrilled to help you with any questions you may have.
+
+You've asked about what the gallery section showcases, and I'm happy to tell you that it's a fantastic way to get a glimpse of our stunning villas, rooms, swimming pool, and other facilities. You can almost feel like you're right there, exploring all that we have to offer!
+
+Now, let's talk about dining. We've got an amazing option for you - a Pre-order Kitchen! Not only is it convenient, but your meals will be freshly prepared just for you, delivered straight to your room.
+
+Our mission here at Lush Garden Resorts is all about making sure our guests feel absolutely delighted and satisfied. We're committed to continually enhancing that guest satisfaction, so every stay with us is a special one.
+
+How exciting to think about planning your dream getaway? What's on your must-see list when you arrive at the resort?
+2026-02-05 19:20:38 - TIME: 8.99s
+2026-02-05 19:20:38 - ================================================================================
+2026-02-05 19:20:45 - SESSION ENDED - ID: ceb21688
+2026-02-05 19:21:06 - Use pytorch device_name: cpu
+2026-02-05 19:21:06 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-02-05 19:21:22 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+2026-02-05 19:21:22 - SESSION STARTED - ID: 0d09e928
+2026-02-05 19:23:22 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+2026-02-05 19:23:23 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-05 19:23:24 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+2026-02-05 19:23:24 - ================================================================================
+2026-02-05 19:23:24 - SESSION: 0d09e928
+2026-02-05 19:23:24 - QUESTION: What is the official website of the resort?
+2026-02-05 19:23:24 - ANSWER: You're looking for the official website of our beautiful resort! I've got that tidbit right here - it's www.lushgardenresort.in. Isn't it lovely? Would you like to know more about our Thiruvidanthai location or perhaps some fun activities we have planned for company outings?
+2026-02-05 19:23:24 - TIME: 1.87s
+2026-02-05 19:23:24 - ================================================================================
+2026-02-05 19:24:53 - SESSION ENDED - ID: 0d09e928
+07-02-2026 15:08:14 - Use pytorch device_name: cpu
+07-02-2026 15:08:14 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+07-02-2026 15:08:43 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+07-02-2026 15:08:43 - SESSION STARTED - ID: 1d48006e
+07-02-2026 15:19:39 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+07-02-2026 15:19:48 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+07-02-2026 15:19:51 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+07-02-2026 15:19:51 - ================================================================================
+07-02-2026 15:19:51 - SESSION: 1d48006e
+07-02-2026 15:19:51 - QUESTION: Can weddings be hosted at Lush Garden Resort?
+07-02-2026 15:19:51 - ANSWER: Absolutely, weddings can indeed be hosted at Lush Garden Resort! We're thrilled to hear that this beautiful venue is a popular choice for many special occasions.
+
+Now, I'm curious... Are you thinking of planning an unforgettable wedding getaway with your loved ones? What's on your mind when it comes to creating the perfect celebration?
+07-02-2026 15:19:51 - TIME: 11.80s
+07-02-2026 15:19:51 - ================================================================================
+07-02-2026 15:20:10 - SESSION ENDED - ID: 1d48006e
+13-02-2026 15:21:39 - Use pytorch device_name: cpu
+13-02-2026 15:21:39 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+13-02-2026 15:21:42 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+13-02-2026 15:21:42 - SESSION STARTED - ID: fe474e4b
+13-02-2026 15:22:01 - SESSION ENDED - ID: fe474e4b
+13-02-2026 15:27:15 - Use pytorch device_name: cpu
+13-02-2026 15:27:15 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+13-02-2026 15:27:19 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+13-02-2026 15:27:19 - SESSION STARTED - ID: b611df7f
+13-02-2026 15:28:31 - SESSION ENDED - ID: b611df7f
+13-02-2026 15:47:30 - Use pytorch device_name: cpu
+13-02-2026 15:47:30 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+13-02-2026 15:47:33 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+13-02-2026 16:01:31 - Use pytorch device_name: cpu
+13-02-2026 16:01:31 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+13-02-2026 16:01:35 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+13-02-2026 16:06:22 - Use pytorch device_name: cpu
+13-02-2026 16:06:22 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+13-02-2026 16:06:25 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+13-02-2026 16:12:47 - Use pytorch device_name: cpu
+13-02-2026 16:12:47 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+13-02-2026 16:12:50 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+13-02-2026 16:28:13 - SESSION STARTED - ID: ad92cfa0
+13-02-2026 16:28:13 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+13-02-2026 16:28:22 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+13-02-2026 16:28:23 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+13-02-2026 16:28:23 - ================================================================================
+13-02-2026 16:28:23 - SESSION: ad92cfa0
+13-02-2026 16:28:23 - QUESTION: what is official website of this resort 
+13-02-2026 16:28:23 - ANSWER: Hello there! I'm so glad you're interested in learning more about Lush Garden Resorts!
+
+The official website of the resort is [www.lushgardenresort.in](https://www.lushgardenresort.in).
+
+Now, would you like to know more about what makes this resort an ideal spot for company outings?
+13-02-2026 16:28:23 - TIME: 10.05s
+13-02-2026 16:28:23 - ================================================================================
+13-02-2026 16:28:48 - SESSION STARTED - ID: ad92cfa0
+13-02-2026 16:28:48 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+13-02-2026 16:28:49 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+13-02-2026 16:28:51 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+13-02-2026 16:28:51 - ================================================================================
+13-02-2026 16:28:51 - SESSION: ad92cfa0
+13-02-2026 16:28:51 - QUESTION: excat location
+13-02-2026 16:28:51 - ANSWER: You're looking for the exact location of our lovely resort! I'm happy to share that with you!
+
+According to my records, Lush Garden Resort is conveniently located on the famous East Coast Road (ECR) in Thiruvidanthai, Chennai, Tamil Nadu - 603 112. You can even find us on a map by clicking this link: https://maps.app.goo.gl/CWrFFToUCVNhAE6LA.
+
+Now that you know where we are, I'm curious... Are you planning to visit us soon and would you like some recommendations on the best activities or places to explore around East Coast Road?
+13-02-2026 16:28:51 - TIME: 2.76s
+13-02-2026 16:28:51 - ================================================================================
+13-02-2026 16:48:46 - Use pytorch device_name: cpu
+13-02-2026 16:48:46 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+13-02-2026 16:48:49 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+13-02-2026 16:51:17 - SESSION STARTED - ID: c1f0f6bf
+13-02-2026 16:51:17 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+13-02-2026 16:51:25 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+13-02-2026 16:51:27 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+13-02-2026 16:51:27 - ================================================================================
+13-02-2026 16:51:27 - SESSION: c1f0f6bf
+13-02-2026 16:51:27 - QUESTION: what is official website for your resort ?
+13-02-2026 16:51:27 - ANSWER: Hello there! I'm thrilled to have you here at our lovely resort!
+
+You're looking for the official website of Lush Garden Resort? Well, let me tell you - it's none other than [www.lushgardenresort.in](https://www.lushgardenresort.in). Yes, that's where you can find all the details about our beautiful property and what we have to offer!
+
+By the way, would you like to explore more of our amazing amenities and services?
+13-02-2026 16:51:27 - TIME: 9.68s
+13-02-2026 16:51:27 - ================================================================================
+13-02-2026 16:51:42 - SESSION STARTED - ID: c1f0f6bf
+13-02-2026 16:51:42 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+13-02-2026 16:51:43 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+13-02-2026 16:51:44 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+13-02-2026 16:51:44 - ================================================================================
+13-02-2026 16:51:44 - SESSION: c1f0f6bf
+13-02-2026 16:51:44 - QUESTION: where it located ?
+13-02-2026 16:51:44 - ANSWER: Hello there! I'm LushBot, your friendly host at Lush Garden Resort!
+
+I'd be delighted to help you find our exact location. We're situated in the beautiful Thiruvidanthai area of Chennai, Tamil Nadu - 603 112.
+
+Would you like to know more about our resort or plan a visit?
+13-02-2026 16:51:44 - TIME: 1.80s
+13-02-2026 16:51:44 - ================================================================================
+13-02-2026 16:52:00 - SESSION STARTED - ID: c1f0f6bf
+13-02-2026 16:52:00 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+13-02-2026 16:52:01 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+13-02-2026 16:52:03 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+13-02-2026 16:52:03 - ================================================================================
+13-02-2026 16:52:03 - SESSION: c1f0f6bf
+13-02-2026 16:52:03 - QUESTION: give a exact location
+13-02-2026 16:52:03 - ANSWER: Hello there! I'm LushBot, your friendly host!
+
+You're looking for an exact location, eh? Well, let me tell you - it's quite easy to find the spot where our beautiful Lush Garden Resort is nestled. The resort is situated in Thiruvidanthai, Chennai, and that's exactly where you'll need to head to experience all the bliss our resort has to offer.
+
+If you'd like to get an even clearer picture of where we are, just take a peek at [Lush Garden Resort - Google Maps](https://maps.app.goo.gl/CWrFFToUCVNhAE6LA.)
+
+Now that I've given you the exact location, I have to ask: Are you all set for a relaxing getaway?
+13-02-2026 16:52:03 - TIME: 3.08s
+13-02-2026 16:52:03 - ================================================================================
+13-02-2026 17:19:12 - Use pytorch device_name: cpu
+13-02-2026 17:19:12 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+13-02-2026 17:19:17 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+13-02-2026 17:21:13 - SESSION STARTED - ID: d6efa1a1
+13-02-2026 17:21:13 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+13-02-2026 17:21:21 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+13-02-2026 17:21:24 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+13-02-2026 17:21:24 - ================================================================================
+13-02-2026 17:21:24 - SESSION: d6efa1a1
+13-02-2026 17:21:24 - QUESTION: where it located
+13-02-2026 17:21:24 - ANSWER: Hello there! I'm so glad you're interested in finding out where we are located!
+
+We are situated on East Coast Road (ECR), Thiruvidanthai, Chennai, Tamil Nadu – 603112, India. You can find us here:
+
+[Lush Garden Resort - Google Maps](https://www.google.com/maps/search/?api=1&query=Lush+Garden+Resort)
+
+Would you like to know more about our beautiful resort or perhaps book a stay with us?
+13-02-2026 17:21:24 - TIME: 10.94s
+13-02-2026 17:21:24 - ================================================================================
+14-02-2026 19:22:53 - Use pytorch device_name: cpu
+14-02-2026 19:22:53 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+14-02-2026 19:25:24 - SESSION STARTED - ID: 391fc255
+14-02-2026 19:25:29 - Error processing request: [WinError 10061] No connection could be made because the target machine actively refused it
+14-02-2026 19:26:33 - Use pytorch device_name: cpu
+14-02-2026 19:26:33 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+14-02-2026 19:27:27 - SESSION STARTED - ID: f691cf21
+14-02-2026 19:27:31 - Error processing request: [WinError 10061] No connection could be made because the target machine actively refused it
+14-02-2026 19:31:06 - SESSION STARTED - ID: 4459e3e7
+14-02-2026 19:31:10 - Error processing request: [WinError 10061] No connection could be made because the target machine actively refused it
+14-02-2026 19:34:15 - Use pytorch device_name: cpu
+14-02-2026 19:34:15 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+14-02-2026 19:34:20 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+14-02-2026 19:35:07 - SESSION STARTED - ID: 825eec09
+14-02-2026 19:35:07 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+14-02-2026 19:35:18 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+14-02-2026 19:35:27 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 200 OK"
+14-02-2026 19:35:27 - ================================================================================
+14-02-2026 19:35:27 - SESSION: 825eec09
+14-02-2026 19:35:27 - QUESTION: i want to book your resort 
+14-02-2026 19:35:27 - ANSWER: Hello there! I'm thrilled to help you plan your next getaway at our beautiful resort!
+
+We'd love to have you stay with us! Our resort is perfect for both short weekend trips and extended stays, so whether you're looking for a quick escape or a longer retreat, we've got you covered.
+
+[www.lushgardenresort.in](https://www.lushgardenresort.in) has everything you need to make your stay with us truly unforgettable. And if you want to find out more about our location, just head over to [Lush Garden Resort - Google Maps](https://www.google.com/maps/search/?api=1&query=Lush+Garden+Resort).
+
+We're also happy to accommodate company outings and retreats, so feel free to reach out to us if you're looking for a unique team-building experience.
+
+Now, let's talk about booking your stay! What dates are you thinking of? And how many guests will be joining you?
+14-02-2026 19:35:27 - TIME: 18.26s
+14-02-2026 19:35:27 - ================================================================================
+14-02-2026 20:39:46 - Use pytorch device_name: cpu
+14-02-2026 20:39:46 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+14-02-2026 20:39:50 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+14-02-2026 20:40:15 - Use pytorch device_name: cpu
+14-02-2026 20:40:15 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+14-02-2026 20:40:21 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+14-02-2026 20:43:41 - Use pytorch device_name: cpu
+14-02-2026 20:43:41 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+14-02-2026 20:43:45 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+14-02-2026 20:49:46 - Use pytorch device_name: cpu
+14-02-2026 20:49:46 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+14-02-2026 20:49:49 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+14-02-2026 21:06:02 - SESSION STARTED - ID: a0e32c7d
+14-02-2026 21:06:02 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+14-02-2026 21:06:10 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+14-02-2026 21:06:11 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 404 Not Found"
+14-02-2026 21:06:11 - ================================================================================
+14-02-2026 21:06:11 - SESSION: a0e32c7d
+14-02-2026 21:06:11 - QUESTION: okok 
+14-02-2026 21:06:11 - ANSWER: Hello there! It's wonderful to chat with you! I hope you're having an amazing day so far!
+
+You've said "okok" - is everything okay? Would you like to talk about something specific or perhaps get some information about a particular topic? Maybe we could discuss something related to relaxation, wellness, or travel? Let me know if there's anything on your mind!
+14-02-2026 21:06:11 - TIME: 8.96s
+14-02-2026 21:06:11 - ================================================================================
+14-02-2026 21:09:34 - Use pytorch device_name: cpu
+14-02-2026 21:09:34 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+14-02-2026 21:09:38 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+14-02-2026 21:10:03 - SESSION STARTED - ID: e19dc350
+14-02-2026 21:10:03 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+14-02-2026 21:10:04 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+14-02-2026 21:10:04 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 404 Not Found"
+14-02-2026 21:10:04 - ================================================================================
+14-02-2026 21:10:04 - SESSION: e19dc350
+14-02-2026 21:10:04 - QUESTION: hii
+14-02-2026 21:10:04 - ANSWER: Hello there! It's lovely to meet you. How can I help you today? Are you looking for some relaxation or information about our beautiful resort?
+14-02-2026 21:10:04 - TIME: 1.52s
+14-02-2026 21:10:04 - ================================================================================
+15-02-2026 16:25:29 - Use pytorch device_name: cpu
+15-02-2026 16:25:29 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+15-02-2026 16:25:35 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+15-02-2026 16:29:40 - SESSION STARTED - ID: 2d7f318b
+15-02-2026 16:29:42 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+15-02-2026 16:29:55 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+15-02-2026 16:29:57 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 404 Not Found"
+15-02-2026 16:29:57 - ================================================================================
+15-02-2026 16:29:57 - SESSION: 2d7f318b
+15-02-2026 16:29:57 - QUESTION: where its located 
+15-02-2026 16:29:57 - ANSWER: I'm happy to help you find our beautiful resort!
+
+Lush Garden Resort is located on East Coast Road (ECR), Thiruvidanthai, Chennai, Tamil Nadu – 603112, India. Would you like to know more about our amenities or activities?
+15-02-2026 16:29:57 - TIME: 16.52s
+15-02-2026 16:29:57 - ================================================================================
+15-02-2026 16:50:01 - Use pytorch device_name: cpu
+15-02-2026 16:50:01 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+15-02-2026 16:50:10 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+15-02-2026 16:50:42 - SESSION STARTED - ID: c71a4feb
+15-02-2026 16:50:43 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+15-02-2026 16:50:52 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+15-02-2026 16:50:54 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 404 Not Found"
+15-02-2026 16:50:54 - ================================================================================
+15-02-2026 16:50:54 - SESSION: c71a4feb
+15-02-2026 16:50:54 - QUESTION: hi
+15-02-2026 16:50:54 - ANSWER: Hello there! It's wonderful to meet you! I hope you're having an amazing day so far!
+
+How can I assist you today? Is there something specific you'd like to know about our lovely resort, or perhaps you're looking for some recommendations on things to do in the area?
+15-02-2026 16:50:54 - TIME: 11.91s
+15-02-2026 16:50:54 - ================================================================================
+15-02-2026 16:51:47 - SESSION STARTED - ID: c71a4feb
+15-02-2026 16:51:48 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+15-02-2026 16:51:50 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+15-02-2026 16:51:56 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 404 Not Found"
+15-02-2026 16:51:56 - ================================================================================
+15-02-2026 16:51:56 - SESSION: c71a4feb
+15-02-2026 16:51:56 - QUESTION: i want to book your resort 
+15-02-2026 16:51:56 - ANSWER: We're thrilled to hear that you're interested in booking our resort! I'm more than happy to help you make your stay with us an unforgettable one!
+
+Yes, we're a fantastic destination for company outings and retreats. Our resort offers the perfect blend of relaxation and productivity, making it an ideal choice for corporate teams looking to bond over some quality time together.
+
+We welcome guests for both short weekend trips and extended stays, so you can choose the duration that suits your needs best!
+
+Now, would you like to know more about our facilities, packages, or perhaps something else?
+15-02-2026 16:51:56 - TIME: 6.43s
+15-02-2026 16:51:56 - ================================================================================
+15-02-2026 17:21:56 - Use pytorch device_name: cpu
+15-02-2026 17:21:56 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+15-02-2026 17:22:03 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+15-02-2026 17:49:53 - Use pytorch device_name: cpu
+15-02-2026 17:49:53 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+15-02-2026 17:49:58 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+15-02-2026 18:39:24 - Use pytorch device_name: cpu
+15-02-2026 18:39:24 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+15-02-2026 18:39:25 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+15-02-2026 18:39:25 - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+15-02-2026 18:39:25 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+15-02-2026 18:39:25 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+15-02-2026 18:39:26 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+15-02-2026 18:39:26 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+15-02-2026 18:39:26 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+15-02-2026 18:39:26 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+15-02-2026 18:39:27 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+15-02-2026 18:39:27 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+15-02-2026 18:39:27 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+15-02-2026 18:39:28 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+15-02-2026 18:39:28 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+15-02-2026 18:39:28 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+15-02-2026 18:39:29 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+15-02-2026 18:39:29 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+15-02-2026 18:39:29 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+15-02-2026 18:39:29 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+15-02-2026 18:39:30 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+15-02-2026 18:39:30 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+15-02-2026 18:39:30 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+15-02-2026 18:39:30 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+15-02-2026 18:39:31 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+15-02-2026 18:39:31 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+15-02-2026 18:39:31 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+15-02-2026 18:39:31 - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+15-02-2026 18:41:24 - SESSION STARTED - ID: efbbb386
+15-02-2026 18:41:25 - HTTP Request: POST http://localhost:6333/collections/my_vectors/points/query "HTTP/1.1 200 OK"
+15-02-2026 18:41:33 - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+15-02-2026 18:41:35 - HTTP Request: PUT http://localhost:6333/collections/chat_logs/points?wait=true "HTTP/1.1 404 Not Found"
+15-02-2026 18:41:35 - ================================================================================
+15-02-2026 18:41:35 - SESSION: efbbb386
+15-02-2026 18:41:35 - QUESTION: where it located
+15-02-2026 18:41:35 - ANSWER: I'm so glad you're interested in finding out where our beautiful resort is located!
+
+Lush Garden Resort is situated on East Coast Road (ECR), Thiruvidanthai, Chennai, Tamil Nadu – 603112, India. We're nestled in a serene and picturesque setting that's sure to make your stay with us truly unforgettable!
+
+Now that you know the address, would you like to plan an itinerary for your visit or learn more about our amazing facilities?
+15-02-2026 18:41:35 - TIME: 10.34s
+15-02-2026 18:41:35 - ================================================================================

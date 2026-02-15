@@ -1,0 +1,6 @@
+qdrant-client
+langchain-ollama
+langchain-huggingface
+sentence-transformers
+fastapi
+uvicorn
